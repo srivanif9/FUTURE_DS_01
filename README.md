@@ -19,31 +19,28 @@ Invoice Date
 Unit Price
 Customer ID
 Country
-Tools & Technologies
+
+**Tools & Technologies**
 Python
 Jupyter Notebook
 Pandas
 NumPy
 Matplotlib
 Seaborn
-Power BI
-Data Cleaning
 
+
+**Data Cleaning**
 The following preprocessing steps were performed:
-
 Removed duplicate records.
 Removed cancelled transactions.
 Removed missing Customer IDs and Product Descriptions.
 Removed rows with negative Quantity and Unit Price.
 Converted Invoice Date into datetime format.
 Created a new Revenue column using:
-
 Revenue = Quantity × Unit Price
 
-Analysis Performed
-
+**Analysis Performed**
 The following analyses were carried out:
-
 Revenue Trend Analysis
 Monthly Sales Analysis
 Top 10 Products by Revenue
@@ -56,7 +53,6 @@ Total Customers
 Average Order Value
 Business Insights Generation
 
-
 **Key Insights**
 
 A small number of products contribute significantly to the overall revenue.
@@ -64,7 +60,8 @@ Revenue shows monthly fluctuations, indicating seasonal demand.
 The United Kingdom contributes the highest sales among all countries.
 A small group of loyal customers generates a large portion of total revenue.
 Sales are concentrated in a few high-performing regions.
-Business Recommendations
+
+**Business Recommendations**
 Focus marketing efforts on top-selling products.
 Expand business in high-performing countries.
 Improve customer retention through loyalty programs.
